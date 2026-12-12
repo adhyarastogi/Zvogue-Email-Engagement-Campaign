@@ -4,9 +4,11 @@ An academic live email marketing project focused on subscriber engagement, brand
 
 ## 📌 Project Overview
 
-This project involved planning, executing, and analyzing an email marketing campaign for Zvogue using GetResponse. The campaign focused on delivering personalized email communications, implementing behavior-based automation, and evaluating subscriber engagement through key email marketing performance indicators.
+Zvogue is a live email marketing project independently developed as part of a six-month Digital Marketing program with upGrad.
 
-The project demonstrates the application of email marketing automation, campaign analytics, KPI measurement, and data-driven optimization.
+The project involved designing personalized email communications, configuring behavior-based automation workflows in GetResponse, executing email campaigns, monitoring audience engagement, and analyzing performance metrics to identify optimization opportunities.
+
+The project demonstrates practical application of email marketing, campaign management, audience segmentation, content development, and data-driven decision-making.
 
 ## Project Presentation
 
