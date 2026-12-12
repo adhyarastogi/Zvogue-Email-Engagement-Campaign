@@ -8,6 +8,12 @@ This project involved planning, executing, and analyzing an email marketing camp
 
 The project demonstrates the application of email marketing automation, campaign analytics, KPI measurement, and data-driven optimization.
 
+## Project Presentation
+
+[View Full Presentation (PDF)](./Zvogue_Email_Engagement_Campaign.pdf)
+
+[Download PowerPoint Presentation](./Zvogue_Email_Engagement_Campaign.pptx)
+
 ## 🎯 Project Objectives
 
 - Develop personalized email communications to engage subscribers.
